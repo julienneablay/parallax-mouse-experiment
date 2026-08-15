@@ -1,0 +1,26 @@
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>Parallax Mouse Demo</title>
+	</head>
+	<link href='https://fonts.googleapis.com/css?family=Josefin+Sans:400,700' rel='stylesheet' type='text/css'>
+	<link rel="stylesheet" type="text/css" href="../style.css">
+	<script src="pixi.js-master/bin/pixi.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.18.2/TweenLite.min.js"></script>
+	<script src="Main.js"></script>
+	<script src="ParallaxContainer.js"></script>
+
+	<body onload="init();">
+		<div align="center">
+			<canvas id="game-canvas" width="800" height="600"></canvas>
+		</div>
+		<p>Move your mouse around the scene and see how mouse parallax works!</p>
+
+		<!--main script-->
+		<script>
+			function init () {
+				main = new Main();
+			}
+		</script>
+	</body>
+</html>
